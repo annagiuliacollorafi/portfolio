@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antispreco — Case Study UX/UI | Portfolio</title>
+  <meta name="description" content="Case study UX/UI dell'app mobile Antispreco: ricerca utente, architettura dell'informazione, wireframe, interfaccia e test di usabilità.">
+
+  <!-- Font: DM Sans + Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="img/annagiulia-collorafi-favicon-bg.png?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Salta al contenuto principale</a>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="index.html" aria-label="Torna alla home">
+        <img src="img/annagiulia-collorafi-logo.png" alt="Logo Annagiulia Collorafi" class="brand-mark__logo">
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Apri menu di navigazione"
+        data-nav-toggle
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navigazione principale" data-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link is-active" href="index.html#progetti">Progetti</a></li>
+          <li><a class="site-nav__link" href="index.html#chi-sono">Chi sono</a></li>
+          <li><a class="site-nav__link" href="index.html#percorso">Il mio percorso</a></li>
+          <li>
+            <a class="btn btn--outline-sm" href="mailto:annagiulia.collorafi@gmail.com">
+              Scrivimi 
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Caso Studio -->
+    <section class="case-hero" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="index.html#progetti" data-reveal>
+          <span aria-hidden="true">&larr;</span>
+          <span>Torna ai progetti</span>
+        </a>
+
+        <div class="case-hero__header" data-reveal>
+          <div>
+            <p class="eyebrow">UX/UI Design</p>
+            <h1 id="case-title" class="heading-xl case-hero__title">Antispreco</h1>
+          </div>
+
+          <p class="case-hero__lead">
+            Dalla ricerca al design: un ecosistema digitale ed ergonomico contro lo spreco alimentare.
+          </p>
+        </div>
+
+        <figure class="case-hero__figure" data-reveal data-reveal-delay="80">
+          <div class="case-hero__media case-hero__media--mint">
+            <img src="img/antispreco-cover.png" alt="Mockup di Antispreco su sfondo verde salvia">
+            <span class="media-badge media-badge--left">UX/UI Design</span>
+          </div>
+        </figure>
+
+        <dl class="case-meta" data-reveal data-reveal-delay="120">
+          <div class="case-meta__item">
+            <dt>Periodo</dt>
+            <dd>Luglio 2026</dd>
+          </div>
+          <div class="case-meta__item">
+            <dt>Ambito</dt>
+            <dd>Progetto di gruppo (UX/UI Design)</dd>
+          </div>
+          <div class="case-meta__item">
+            <dt>Strumenti</dt>
+            <dd>Questionari, Interviste, Figma e User Testing</dd>
+          </div>
+          <div class="case-meta__item">
+            <dt>Focus</dt>
+            <dd>Ricerca utente, usabilità, ergonomia cognitiva</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Sezione 1: Dall'idea al progetto -->
+    <section class="section" aria-labelledby="idea-title">
+      <div class="container split-layout split-layout--1-2">
+        <div data-reveal>
+          <p class="eyebrow">Il contesto</p>
+          <h2 id="idea-title" class="heading-lg">
+            Dall'idea<br>
+            <span class="accent-serif">al progetto.</span>
+          </h2>
+          
+          <a class="btn btn--outline-sm" href="https://www.figma.com/proto/I4xyE0S1srf5dSCnNpsglw/Antispreco?node-id=353-5418&p=f&viewport=162%2C638%2C0.04&t=kqogFOxMPdJ97PUc-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=353%3A5418&page-id=1%3A335" target="_blank" rel="noopener noreferrer">
+            <span>Vedi il prototipo</span>
+          </a>
+        </div>
+
+        <div data-reveal data-reveal-delay="90">
+          <p class="about-lead">
+            La gestione alimentare quotidiana è complessa e si scontra spesso con mancanza di tempo e stanchezza causando sovraccarico cognitivo, stress, acquisti impulsivi e un notevole spreco alimentare domestico.
+          </p>
+          <p class="text-muted">
+            L'obiettivo è creare un ecosistema digitale che semplifichi la pianificazione dei pasti e della spesa e aiuti le persone a ridurre lo spreco alimentare, offrendo suggerimenti pratici e ricette personalizzabili. 
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 2: Metodo, scelte, progetto -->
+    <section class="section section--lavender" aria-labelledby="method-title">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow">Il percorso progettuale</p>
+          <h2 id="method-title" class="heading-lg">
+            Metodo, scelte, <span class="accent-serif">progetto.</span>
+          </h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-column" data-reveal data-reveal-delay="0">
+            <span class="step-column__num accent-serif" aria-hidden="true">01</span>
+            <h3 class="step-column__title">Ricerca e analisi</h3>
+            <p class="step-column__desc">
+              Studio del problema e definizione degli obiettivi tramite analisi della letteratura e del benchmark di settore e somministrazione di questionari e interviste agli utenti.
+            </p>
+          </article>
+
+          <article class="step-column" data-reveal data-reveal-delay="80">
+            <span class="step-column__num accent-serif" aria-hidden="true">02</span>
+            <h3 class="step-column__title">Definizione e ideazione</h3>
+            <p class="step-column__desc">
+              Creazione di tre user personas, definizione dell'architettura informativa e realizzazione di wireframe e design system. Ricerca a partire dagli ingredienti, ricette personalizzabili e consigli di conservazione in un unico ecosistema.
+            </p>
+          </article>
+
+          <article class="step-column" data-reveal data-reveal-delay="160">
+            <span class="step-column__num accent-serif" aria-hidden="true">03</span>
+            <h3 class="step-column__title">Prototipazione e test</h3>
+            <p class="step-column__desc">
+              Realizzazione del prototipo Figma ad alta fedeltà e test di usabilità con 6 persone e 4 task. I feedback hanno portato a migliorare la visibilità della fotocamera, aggiungere label alla navbar e rendere più esplicite le informazioni sugli ingredienti.
+            </p>
+          </article>
+        </div>
+
+        <div class="process-box" role="region" aria-label="Timeline del processo di design in 3 settimane">
+          <div class="process-inner">
+            <div class="process-phases">
+              <div class="phase-step"><span>Discover</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Define</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Ideate</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Design</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Test</span><i class="phase-dot"></i></div>
+            </div>
+
+            <div class="gantt-grid">
+              <div class="gantt-bar" style="grid-column: 1 / 4; grid-row: 1;">Desk Research</div>
+              <div class="gantt-bar" style="grid-column: 1 / 4; grid-row: 2;">Survey</div>
+              <div class="gantt-bar" style="grid-column: 2 / 5; grid-row: 3;">Interviews</div>
+              <div class="gantt-bar" style="grid-column: 5 / 8; grid-row: 3;">Benchmarking</div>
+              <div class="gantt-bar" style="grid-column: 3 / 6; grid-row: 4;">Insights</div>
+              <div class="gantt-bar" style="grid-column: 6 / 9; grid-row: 4;">User Personas</div>
+              <div class="gantt-bar" style="grid-column: 5 / 8; grid-row: 5;">Information Architecture</div>
+              <div class="gantt-bar" style="grid-column: 6 / 9; grid-row: 6;">Wireframe</div>
+              <div class="gantt-bar" style="grid-column: 9 / 12; grid-row: 6;">Design System &amp; UI</div>
+              <div class="gantt-bar" style="grid-column: 8 / 13; grid-row: 7;">Prototype Figma</div>
+              <div class="gantt-bar" style="grid-column: 10 / 13; grid-row: 8;">Agile Test</div>
+            </div>
+
+            <div class="gantt-weeks">
+              <span>Settimana 1 · Ricerca</span>
+              <span>Settimana 2 · Sintesi &amp; Struttura</span>
+              <span>Settimana 3 · UI &amp; Validazione</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- Sezione 3: Ricerca -> 3 KPI + Problemi (sx) / Soluzioni (dx più in basso) -->
+    <section class="section" aria-labelledby="research-title">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow eyebrow--green">Ricerca e opportunità</p>
+          <h2 id="research-title" class="heading-lg">
+            Meno carico mentale,<br>
+            <span class="accent-serif accent-serif--green">più spazio alle buone abitudini.</span>
+          </h2>
+        </div>
+
+        <!-- 3 box dati -->
+        <div class="kpi-grid kpi-grid--3" data-reveal>
+          <div class="kpi-box">
+            <p class="kpi-box__value">122</p>
+            <p class="kpi-box__label">risposte al questionario</p>
+          </div>
+          <div class="kpi-box">
+            <p class="kpi-box__value">6</p>
+            <p class="kpi-box__label">interviste semi-strutturate</p>
+          </div>
+          <div class="kpi-box">
+            <p class="kpi-box__value">5</p>
+            <p class="kpi-box__label">app analizzate nel benchmark</p>
+          </div>
+        </div>
+
+        <!-- Problemi (sx) e Soluzioni (dx, leggermente più in basso) -->
+        <div class="ps-grid">
+          <div class="ps-block" data-reveal data-reveal-delay="40">
+            <h3 class="ps-block__title">Problemi</h3>
+            <ul class="ps-list">
+              <li>Spesa, ricette e gestione della dispensa sono frammentate su strumenti diversi.</li>
+              <li>Forte divario tra l'intenzione di non sprecare e le abitudini reali per mancanza di tempo.</li>
+              <li>Difficoltà nell'usare il telefono mentre si cucina e nel ricordare gli alimenti in scadenza.</li>
+            </ul>
+          </div>
+
+          <div class="ps-block ps-block--offset" data-reveal data-reveal-delay="120">
+            <h3 class="ps-block__title">Soluzioni proposte</h3>
+            <ul class="ps-list">
+              <li>Riunire dispensa, ricette personalizzabili e pianificazione pasti in un unico ecosistema familiare.</li>
+              <li>Offrire suggerimenti pratici con un tono positivo, senza sensi di colpa.</li>
+              <li>Progettare ricette flessibili, feedback visivi chiari e supporto immediato anche in cucina.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sezione 4: Il progetto, da vicino (Scrollytelling: Wireframe -> Mockup -> 6 Schermate) -->
+    <section class="section section--mint" aria-labelledby="closeup-title">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow eyebrow--green">Il prototipo</p>
+          <h2 id="closeup-title" class="heading-lg">
+            Il progetto, <span class="accent-serif accent-serif--green">da vicino.</span>
+          </h2>
+        </div>
+
+        <!-- Contenitore interattivo allo scroll (su mobile diventa flusso verticale pulito) -->
+        <div class="scrolly" data-scrolly data-step="1">
+          <div class="scrolly__sticky">
+            <!-- Indicatori di avanzamento accessibili (visibili solo in modalità scrollytelling) -->
+            <div class="scrolly__nav" role="group" aria-label="Fasi dell'interfaccia">
+              <button class="scrolly__dot" type="button" data-scrolly-goto="1" aria-current="step">
+                Wireframe
+              </button>
+              <button class="scrolly__dot" type="button" data-scrolly-goto="2">
+                Mockup 
+              </button>
+              <button class="scrolly__dot" type="button" data-scrolly-goto="3">
+                Schermate
+              </button>
+            </div>
+
+            <div class="scrolly__stage">
+              <!-- Fasi 1 & 2: Wireframe -> Mockup + Testi laterali -->
+              <div class="scrolly__compare">
+                <!-- Immagine 1: Wireframe Home -->
+                <figure class="scrolly__media scrolly__media--wireframe">
+                  <div class="scrolly__phone-frame">
+                    <img src="img/antispreco-wf-home.png" alt="Wireframe a bassa fedeltà della schermata Home di Antispreco">
+                  </div>
+                </figure>
+
+                <!-- Testo 1: Wireframe -->
+                <div class="scrolly__copy scrolly__copy--wireframe">
+                  <p class="eyebrow eyebrow--green">Fase 01 &middot; Struttura</p>
+                  <h3 class="heading-md">Prima l'architettura, poi lo stile.</h3>
+                  <p class="text-muted">
+                    Abbiamo creato i wireframe dell'app per visualizzare la gerarchia degli elementi nelle varie pagine. Ad esempio, nella home troviamo la ricerca per testo o fotocamera in alto e poi l'accesso veloce a ricette suggerite per l'utente e suddivise per categorie.
+                  </p>
+                </div>
+
+                <!-- Immagine 2: Mockup Home -->
+                <figure class="scrolly__media scrolly__media--mockup">
+                  <div class="scrolly__phone-frame scrolly__phone-frame--hifi">
+                    <img src="img/antispreco-mockup-home.png" alt="Mockup ad alta fedeltà della schermata Home di Antispreco">
+                  </div>
+                </figure>
+
+                <!-- Testo 2: Mockup -->
+                <div class="scrolly__copy scrolly__copy--mockup">
+                  <p class="eyebrow eyebrow--green">Fase 02 &middot; Linguaggio visivo</p>
+                  <h3 class="heading-md">Dal wireframe all'interfaccia finale.</h3>
+                  <p class="text-muted">
+                    Ai wireframe sono stati aggiunti i dettagli visivi, la palette colori e le immagini per creare un mockup realistico dell'app che permettesse di vedere ed esplorare chiaramente le varie funzionalità.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Fase 3: Sdoppiamento nelle 5 schermate -->
+              <div class="scrolly__screens" aria-label="Le cinque schermate principali dell'app">
+                <figure class="scrolly-screen">
+                  <div class="scrolly-screen__frame">
+                    <img src="img/antispreco-mockup-home.png" alt="Schermata Home con ricerca e ricette suggerite">
+                  </div>
+                  <figcaption class="scrolly-screen__caption">
+                    <span class="eyebrow eyebrow--green">Home personalizzata</span><br>Barra di ricerca e ricette consigliate su misura.
+                  </figcaption>
+                </figure>
+
+                <figure class="scrolly-screen">
+                  <div class="scrolly-screen__frame">
+                    <img src="img/antispreco-mockup-filtri.png" alt="Schermata ricerca tramite fotocamera e filtri">
+                  </div>
+                  <figcaption class="scrolly-screen__caption">
+                    <span class="eyebrow eyebrow--green">Filtri di ricerca</span><br>Ricerca per immagini, ingredienti, tempo di preparazione e dieta.
+                  </figcaption>
+                </figure>
+
+                <figure class="scrolly-screen">
+                  <div class="scrolly-screen__frame">
+                    <img src="img/antispreco-mockup-ricetta.png" alt="Schermata ricetta personalizzabile">
+                  </div>
+                  <figcaption class="scrolly-screen__caption">
+                    <span class="eyebrow eyebrow--green">Ricette modificabili</span><br>Ricette con ingredienti modificabili e passi guidati.
+                  </figcaption>
+                </figure>
+
+                <figure class="scrolly-screen">
+                  <div class="scrolly-screen__frame">
+                    <img src="img/antispreco-mockup-riciclo.png" alt="Schermata riciclo con consigli di conservazione e salva-scarti">
+                  </div>
+                  <figcaption class="scrolly-screen__caption">
+                    <span class="eyebrow eyebrow--green">Consigli per riciclare</span><br>Consigli di conservazione e ricette salva-scarti.
+                  </figcaption>
+                </figure>
+
+                <figure class="scrolly-screen">
+                  <div class="scrolly-screen__frame">
+                    <img src="img/antispreco-mockup-profilo.png" alt="Schermata sezione Profilo">
+                  </div>
+                  <figcaption class="scrolly-screen__caption">
+                    <span class="eyebrow eyebrow--green">Pianificazione e insights</span><br>Resoconto settimanale e l'organizzazione dei pasti.
+                  </figcaption>
+                </figure>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 5: Feedback (3 blocchi alternati sx / dx / sx con immagine sotto) -->
+    <section class="section" aria-labelledby="feedback-title">
+      <div class="container">
+        <div class="section-intro section-intro--wide" data-reveal>
+          <p class="eyebrow eyebrow--green">Validare e iterare</p>
+          <h2 id="feedback-title" class="heading-lg">
+            Il feedback diventa <span class="accent-serif accent-serif--green">design.</span>
+          </h2>
+          <p class="section-subtitle">
+            I test hanno coinvolto 3 uomini e 3 donne, tra 24 e 55 anni. I task riguardavano riconoscimento per immagine, ricerca per ingredienti, conservazione e modifica di una ricetta. Le funzionalità sono state apprezzate, ma sono emerse alcune criticità che abbiamo cercato di correggere:
+          </p>
+        </div>
+
+        <div class="feedback-flow">
+          <!-- Card 1: allineata a sinistra con border-left -->
+          <article class="feedback-card feedback-card--left" data-reveal>
+            <h3 class="feedback-card__title">Fotocamera poco individuabile</h3>
+            <p class="feedback-card__desc">
+              Migliorata la visibilità dell'icona per rendere più evidente la ricerca per immagini direttamente dalla barra di ricerca.
+            </p>
+            <figure class="feedback-card__media">
+              <img src="img/antispreco-fix-camera.png" alt="Confronto prima e dopo dell'icona fotocamera nella barra di ricerca"> 
+            </figure>
+          </article>
+
+          <!-- Card 2: allineata a destra con border-right -->
+          <article class="feedback-card feedback-card--right" data-reveal>
+            <h3 class="feedback-card__title">Navbar non riconosciuta</h3>
+            <p class="feedback-card__desc">
+              Aggiunte label testuali sotto le icone della barra inferiore per chiarire immediatamente la navigazione tra le cinque sezioni.
+            </p>
+            <figure class="feedback-card__media">
+              <img src="img/antispreco-fix-navbar.png" alt="Confronto prima e dopo della barra di navigazione inferiore con etichette testuali">
+            </figure>
+          </article>
+
+          <!-- Card 3: allineata a sinistra con border-left -->
+          <article class="feedback-card feedback-card--left" data-reveal>
+            <h3 class="feedback-card__title">Informazioni poco esplicite</h3>
+            <p class="feedback-card__desc">
+              Inserita la scritta &ldquo;Info&rdquo; accanto alla freccia per invitare a scoprire di più su conservazione e utilizzo degli ingredienti.
+            </p>
+            <figure class="feedback-card__media">
+              <img src="img/antispreco-fix-info.png" alt="Confronto prima e dopo dell'etichetta Info sugli ingredienti">
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 6: Cosa ha preso forma / L'output finale -->
+    <section class="section section--tight-top" aria-labelledby="output-title">
+      <div class="container split-layout split-layout--output">
+        <div data-reveal>
+          <p class="eyebrow">Cosa ha preso forma</p>
+          <h2 id="output-title" class="heading-lg">
+            L'output <span class="accent-serif">finale.</span>
+          </h2>
+          <p class="output-lead">
+            Un prototipo Figma interattivo e navigabile che permette di esplorare tutte le funzioni dell'app.
+          </p>
+        </div>        
+      </div>
+
+      <div class="container" data-reveal data-reveal-delay="80">
+        <div class="figma-embed-wrap">
+          <iframe
+            src="https://embed.figma.com/proto/FNAAr6swsdAJdKqemiEN2O/Progetto-Ergo-VERO?page-id=1%3A335&node-id=455-6051&starting-point-node-id=353%3A5418&scaling=scale-down-width&content-scaling=fixed&hide-ui=1&embed-host=share"
+            title="Prototipo interattivo dell'app Antispreco"
+            loading="lazy"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prossimo progetto: Morena Tigano -->
+    <aside class="next-project" aria-label="Prossimo progetto">
+      <div class="container">
+        <a class="next-project__link" href="morena-tigano.html">
+          <div>
+            <span class="next-project__eyebrow">Prossimo progetto</span>
+            <span class="next-project__title">Morena Tigano</span>
+          </div>
+          <span class="next-project__arrow arrow-diag" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Annagiulia Collorafi</p>
+
+      <div class="footer-contacts">
+        <a class="footer-email" href="mailto:annagiulia.collorafi@gmail.com">
+          annagiulia.collorafi@gmail.com
+        </a>
+        <a
+          class="footer-social"
+          href="https://www.linkedin.com/in/annagiulia-collorafi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img class="footer-icon" src="img/linkedin.png" alt="Profilo LinkedIn di Annagiulia Collorafi">
+        </a>
+      </div>
+
+      <a class="footer-top" href="#main-content">Torna su <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

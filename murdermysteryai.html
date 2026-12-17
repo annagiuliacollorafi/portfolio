@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MurderMysteryAI — Case Study AI-Native Game | Annagiulia Collorafi</title>
+  <meta name="description" content="Case study di progettazione e sviluppo di MurderMysteryAI: web app investigativa AI-native basata su Gemini 3 e Gemini 2.5 Flash Image.">
+
+  <!-- Font: DM Sans + Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="img/annagiulia-collorafi-favicon-bg.png?v=2">
+
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Salta al contenuto principale</a>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="index.html" aria-label="Torna alla home">
+        <img src="img/annagiulia-collorafi-logo.png" alt="Logo Annagiulia Collorafi" class="brand-mark__logo">
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Apri menu di navigazione"
+        data-nav-toggle
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navigazione principale" data-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link is-active" href="index.html#progetti">Progetti</a></li>
+          <li><a class="site-nav__link" href="index.html#chi-sono">Chi sono</a></li>
+          <li><a class="site-nav__link" href="index.html#percorso">Il mio percorso</a></li>
+          <li>
+            <a class="btn btn--outline-sm" href="mailto:annagiulia.collorafi@gmail.com">
+              Scrivimi 
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Caso Studio -->
+    <section class="case-hero section--paper" aria-labelledby="case-title">
+      <div class="container">
+        <a class="back-link" href="index.html#progetti" data-reveal>
+          <span aria-hidden="true">&larr;</span>
+          <span>Tutti i progetti</span>
+        </a>
+
+        <div class="case-hero__header" data-reveal>
+          <div>
+            <p class="eyebrow">AI-Native Game</p>
+            <h1 id="case-title" class="heading-xl case-hero__title">MurderMysteryAI</h1>
+          </div>
+          <p class="case-hero__lead">
+            Un gioco investigativo AI-native rigiocabile all'infinito.
+
+          </p>
+        </div>
+
+        <figure class="case-hero__figure" data-reveal data-reveal-delay="80">
+          <div class="case-hero__media case-hero__media--noir">
+            <img src="img/murdermysteryai-cover.png" alt="Interfaccia di gioco di MurderMysteryAI con il caso sulla sinistra e la chat con il Commissario AI a destra"> 
+            <span class="media-badge media-badge--left">Gioco online interattivo</span>
+          </div>
+        </figure>
+
+        <dl class="case-meta" data-reveal data-reveal-delay="120">
+          <div class="case-meta__item">
+            <dt>Periodo</dt>
+            <dd>Gennaio 2026</dd>
+          </div>          
+          <div class="case-meta__item">
+            <dt>Ambito</dt>
+            <dd>Progetto di gruppo (AI-native)</dd>
+          </div>
+          <div class="case-meta__item">
+            <dt>Strumenti</dt>
+            <dd>Google AI Studio, Gemini, React</dd>
+          </div>
+          <div class="case-meta__item">
+            <dt>Focus</dt>
+            <dd>Innovazione, AI, game design</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Sezione 1: Il punto di partenza -->
+    <section class="section section--paper section--tight-top" aria-labelledby="idea-title">
+      <div class="container split-layout split-layout--1-2">
+        <div data-reveal>
+          <p class="eyebrow">Il contesto</p>
+          <h2 id="idea-title" class="heading-lg">
+            Dall'idea<br>
+            <span class="accent-serif">al gioco.</span>
+          </h2>
+        </div>
+
+        <div data-reveal data-reveal-delay="90">
+          <p class="about-lead">
+            Una web app investigativa in cui il giocatore deve raccogliere indizi, analizzare prove e interrogare sospettati per risolvere un omicidio generato in tempo reale. Testo, immagini e dialoghi sono generati in modo dinamico dall'AI.
+          </p>
+          <p class="text-muted">
+            L'obiettivo era superare i limiti dei mystery game pre-scritti, caratterizzati da scarsa rigiocabilità, interazioni rigide e mondo chiuso, senza sacrificare la coerenza logica necessaria a un'indagine. Il sistema deve generare casi sempre diversi, ma mantenere stabili colpevole, movente, arma, prove e alibi per tutta la partita.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 2: Metodo, scelte, progetto -->
+    <section class="section section--lavender" aria-labelledby="method-title">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow">Il percorso progettuale</p>
+          <h2 id="method-title" class="heading-lg">
+            Metodo, scelte, <span class="accent-serif">progetto.</span>
+          </h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-column" data-reveal data-reveal-delay="0">
+            <span class="step-column__num accent-serif" aria-hidden="true">01</span>
+            <h3 class="step-column__title">Generare un caso giocabile</h3>
+            <p class="step-column__desc">
+              L'utente sceglie tema e difficoltà, quindi l'AI genera un caso completo con sospettati, prove e indizi coerenti tra loro.
+            </p>
+          </article>
+
+          <article class="step-column" data-reveal data-reveal-delay="80">
+            <span class="step-column__num accent-serif" aria-hidden="true">02</span>
+            <h3 class="step-column__title">Proteggere la verità</h3>
+            <p class="step-column__desc">
+              Una Single Source of Truth definisce assassino, arma, movente, dinamica e attributi dei personaggi. L'AI consulta questi dati invece di inventare nuovi fatti durante la partita.
+            </p>
+          </article>
+
+          <article class="step-column" data-reveal data-reveal-delay="160">
+            <span class="step-column__num accent-serif" aria-hidden="true">03</span>
+            <h3 class="step-column__title">Trasformare l'AI in Game Master</h3>
+            <p class="step-column__desc">
+              Il Commissario riceve messaggio, caso completo, cronologia e suggerimenti rimasti; mantiene la persona, riconosce l'intento e accompagna la deduzione senza rivelare la soluzione.
+            </p>
+          </article>
+        </div>
+
+        <div class="process-box" role="region" aria-label="Timeline del processo di design in 3 settimane">
+          <div class="process-inner">
+            <div class="process-phases">
+              <div class="phase-step"><span>Discover</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Define</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Ideate</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Design</span><i class="phase-dot"></i></div>
+              <div class="phase-step"><span>Test</span><i class="phase-dot"></i></div>
+            </div>
+
+            <div class="gantt-grid-2-cols">
+              <div class="gantt-bar" style="grid-column: 1 / 4; grid-row: 1;">Research</div>
+              <div class="gantt-bar" style="grid-column: 2 / 5; grid-row: 2;">Technology Definition</div>
+              <div class="gantt-bar" style="grid-column: 4 / 7; grid-row: 3;">Game Design</div>
+              <div class="gantt-bar" style="grid-column: 7 / 11; grid-row: 4;">Game Development</div>
+              <div class="gantt-bar" style="grid-column: 10 / 12; grid-row: 5;">Test</div>
+            </div>
+
+            <div class="gantt-weeks gantt-2-weeks">
+              <span>Settimana 1 · Ricerca e ideazione</span>
+              <span>Settimana 2 · Realizzazione e test</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sezione 3: Dal copione al sistema + Problemi (sx) / Soluzioni (dx più in basso) -->
+    <section class="section section--paper" aria-labelledby="system-title">
+      <div class="container">
+        <div class="split-layout split-layout--1-2 case-section-top" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--bordeaux">Dal copione al sistema</p>
+            <h2 id="system-title" class="heading-lg">
+              Un mistero<br> che non si
+              <span class="accent-serif accent-serif--bordeaux">ripete.</span>
+            </h2>
+          </div>
+
+          <div>
+            <p class="about-lead">
+              L'AI non aggiunge semplicemente dialoghi a una storia: genera il mondo di gioco e poi lo amministra, lasciando al giocatore libertà di indagine, superando i limiti dei mystery game tradizionali.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 card statiche -->
+        <div class="system-cards-grid" data-reveal data-reveal-delay="60">
+          <article class="system-card">
+            <span class="system-card__num accent-serif accent-serif--bordeaux" aria-hidden="true">01</span>
+            <h3 class="system-card__title">Scarsa rigiocabilità</h3>
+            <p class="system-card__desc">
+              Nei giochi tradizionali, una volta scoperto il colpevole, il gioco si conclude. Qui ogni sessione crea un nuovo caso da risolvere.
+            </p>
+          </article>
+
+          <article class="system-card">
+            <span class="system-card__num accent-serif accent-serif--bordeaux" aria-hidden="true">02</span>
+            <h3 class="system-card__title">Interazione limitata</h3>
+            <p class="system-card__desc">
+              Il linguaggio naturale sostituisce comandi rigidi e scelte predefinite: il detective può formulare domande e richieste investigative, interagendo con il game master come se fosse un vero investigatore.
+            </p>
+          </article>
+
+          <article class="system-card">
+            <span class="system-card__num accent-serif accent-serif--bordeaux" aria-hidden="true">03</span>
+            <h3 class="system-card__title">Mondo chiuso</h3>
+            <p class="system-card__desc">
+              Timeline, relazioni, prove e attributi vengono generati insieme, così il sistema può rispondere anche fuori da un percorso narrativo prestabilito.
+            </p>
+          </article>
+        </div>
+
+        <!-- Problemi (sx con border-left) e Soluzioni (dx più in basso con border-right) -->
+        <div class="ps-grid ps-grid--bordeaux">
+          <div class="ps-block ps-block--left-bordeaux" data-reveal data-reveal-delay="40">
+            <h3 class="ps-block__title">Possibili problemi</h3>
+            <ul class="ps-list ps-list--bordeaux">
+              <li>Testo non vincolato a uno schema che rischia di generare elementi incompleti o incompatibili con l'interfaccia.</li>
+              <li>Rischio di contraddizioni e allucinazioni narrative su colpevole, alibi e indizi durante gli interrogatori.</li>
+              <li>Disallineamento visivo tra descrizioni testuali dei reperti e immagini generate separatamente.</li>
+              <li>AI conversazionale che può perdere il filo dell'indagine o svelare direttamente la soluzione.</li>
+            </ul>
+          </div>
+
+          <div class="ps-block ps-block--left-bordeaux ps-block--offset" data-reveal data-reveal-delay="120">
+            <h3 class="ps-block__title">Soluzioni proposte</h3>
+            <ul class="ps-list ps-list--bordeaux">
+              <li><strong>JSON-first:</strong> la generazione strutturata produce scena, personaggi, prove, indizi e soluzione come un unico oggetto <code>CrimeCase</code>.</li>
+              <li><strong>Single Source of Truth:</strong> assassino, arma, movente, dinamica e alibi vengono fissati all'inizio e non cambiano durante la partita.</li>
+              <li><strong>Due modelli, una storia:</strong> Gemini 3 genera logica e narrazione; Gemini 2.5 Flash Image traduce le descrizioni in immagini coerenti.</li>
+              <li><strong>Un Game Master con memoria:</strong> a ogni turno il Commissario riceve caso, cronologia e suggerimenti per dosare gli indizi senza spoiler.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 4: Interfaccia / Schermate originali (4 righe alternate su sfondo chiaro coordinato) -->
+    <section class="section section--blush-tint" aria-labelledby="interface-title">
+      <div class="container">
+        <div class="split-layout split-layout--1-2 case-section-top" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--bordeaux">Interfaccia </p>
+            <h2 id="interface-title" class="heading-lg">
+              Un fascicolo digitale,<br>
+              <span class="accent-serif accent-serif--bordeaux">sempre vivo.</span>
+            </h2>
+          </div>
+
+          <div>
+            <p class="about-lead">
+              Palette scura, tipografia dattilografica e fotografie monocromatiche costruiscono l'atmosfera; la struttura separa configurazione, tavolo prove e dialogo con il Commissario.
+            </p>
+          </div>
+        </div>
+
+        <div class="ui-showcase-list">
+          <!-- 1. Immagine a sinistra, testo a destra -->
+          <article class="ui-showcase-row" data-reveal>
+            <figure class="ui-showcase-row__media">
+              <img src="img/murdermysteryai-screen-1.png" alt="Schermata iniziale di configurazione dell'indagine in MurderMysteryAI"> 
+            </figure>
+
+            <div class="ui-showcase-row__copy">
+              <p class="eyebrow eyebrow--bordeaux">01 &middot; Setup</p>
+              <h3 class="heading-md">Configurare l'indagine</h3>
+              <p class="ui-showcase-row__desc">
+                Ambientazione e difficoltà definiscono il perimetro della partita, permettendo al giocatore di avviare ogni volta un caso inedito calibrato sul livello di sfida desiderato.
+              </p>
+            </div>
+          </article>
+
+          <!-- 2. Testo a sinistra, immagine a destra -->
+          <article class="ui-showcase-row ui-showcase-row--reverse" data-reveal>
+            <figure class="ui-showcase-row__media">
+              <img src="img/murdermysteryai-screen-2.png" alt="Schermata di caricamento con progresso della generazione del fascicolo"> 
+            </figure>
+
+            <div class="ui-showcase-row__copy">
+              <p class="eyebrow eyebrow--bordeaux">02 &middot; Generazione</p>
+              <h3 class="heading-md">Rendere visibile l'attesa</h3>
+              <p class="ui-showcase-row__desc">
+                Il caricamento racconta l'avanzamento mentre testo e immagini vengono generati, trasformando i secondi di attesa in un'introduzione narrativa al fascicolo in arrivo.
+              </p>
+            </div>
+          </article>
+
+          <!-- 3. Immagine a sinistra, testo a destra -->
+          <article class="ui-showcase-row" data-reveal>
+            <figure class="ui-showcase-row__media">
+              <img src="img/murdermysteryai-screen-3.png" alt="Tavolo investigativo con rapporto del detective, sospettati e chat con il Commissario">
+            </figure>
+
+            <div class="ui-showcase-row__copy">
+              <p class="eyebrow eyebrow--bordeaux">03 &middot; Tavolo investigativo</p>
+              <h3 class="heading-md">Esplorare il fascicolo</h3>
+              <p class="ui-showcase-row__desc">
+                Rapporto, reperti, sospettati e verbale convivono nel tavolo investigativo, organizzati su colonne chiare per consultare gli indizi mentre si interroga il Commissario.
+              </p>
+            </div>
+          </article>
+
+          <!-- 4. Testo a sinistra, immagine a destra -->
+          <article class="ui-showcase-row ui-showcase-row--reverse" data-reveal>
+            <figure class="ui-showcase-row__media">
+              <img src="img/murdermysteryai-screen-4.png" alt="Schermata di analisi al microscopio di un reperto in MurderMysteryAI"> 
+            </figure>
+
+            <div class="ui-showcase-row__copy">
+              <p class="eyebrow eyebrow--bordeaux">04 &middot; Reperti</p>
+              <h3 class="heading-md">Analizzare le prove</h3>
+              <p class="ui-showcase-row__desc">
+                Ogni reperto abilita azioni coerenti con i dati stabiliti a inizio partita, consentendo ispezioni visive e approfondimenti scientifici, analisi e interrogazioni dei sospettati.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 5: Caso Studio / L'ultima nota del Blue Velvet (KPI + 3 blocchi alternati) -->
+    <section class="section section--paper" aria-labelledby="casestudy-title">
+      <div class="container">
+        <div class="split-layout split-layout--1-2 case-section-top" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--bordeaux">Caso studio &middot; L'ultima nota del Blue Velvet</p>
+            <h2 id="casestudy-title" class="heading-lg">
+              Dagli indizi alla <span class="accent-serif accent-serif--bordeaux">soluzione.</span>
+            </h2>
+          </div>
+
+          <div>
+            <p class="about-lead">
+              Un'indagine noir di difficoltà media ha verificato coerenza logica, qualità multimodale e comportamento del Game Master.
+            </p>
+          </div>
+        </div>
+
+        <!-- 4 KPI -->
+        <div class="kpi-grid kpi-grid--4" data-reveal data-reveal-delay="60">
+          <div class="kpi-box">
+            <p class="kpi-box__value kpi-box__value--bordeaux">6</p>
+            <p class="kpi-box__label">sospettati</p>
+          </div>
+          <div class="kpi-box">
+            <p class="kpi-box__value kpi-box__value--bordeaux">6 + 6</p>
+            <p class="kpi-box__label">prove e indizi visivi</p>
+          </div>
+          <div class="kpi-box">
+            <p class="kpi-box__value kpi-box__value--bordeaux">58 s</p>
+            <p class="kpi-box__label">generazione del caso</p>
+          </div>
+          <div class="kpi-box">
+            <p class="kpi-box__value kpi-box__value--bordeaux">&lt; 1,5 s</p>
+            <p class="kpi-box__label">risposta del Game Master</p>
+          </div>
+        </div>
+
+        <!-- 3 blocchi alternati (sx con border-left / dx con border-right / sx con border-left) -->
+        <div class="case-insights-flow">
+          <article class="case-insight-block case-insight-block--left" data-reveal>
+            <p class="case-insight-block__eyebrow">01 &middot; Coerenza logica</p>
+            <h3 class="case-insight-block__title">Una deduzione tracciabile</h3>
+            <p class="case-insight-block__desc">
+              Analisi chimica, interrogatori, verifica degli alibi e confronto del DNA hanno costruito una catena di prove compatibile con la soluzione iniziale.
+            </p>
+          </article>
+
+          <article class="case-insight-block case-insight-block--right" data-reveal>
+            <p class="case-insight-block__eyebrow">02 &middot; Qualità multimodale</p>
+            <h3 class="case-insight-block__title">Testo e immagine allineati</h3>
+            <p class="case-insight-block__desc">
+              La generazione in due fasi ha prodotto reperti visivamente coerenti con le descrizioni, pur mostrando il limite del pseudo-testo nei documenti.
+            </p>
+          </article>
+
+          <article class="case-insight-block case-insight-block--left" data-reveal>
+            <p class="case-insight-block__eyebrow">03 &middot; Interazione</p>
+            <h3 class="case-insight-block__title">Il ruolo resta credibile</h3>
+            <p class="case-insight-block__desc">
+              Il Commissario non ha rivelato direttamente il colpevole: ha fornito contesto e suggerimenti graduati, incoraggiando il ragionamento.
+            </p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sezione 6: Cosa ha preso forma / L'output finale + Video presentazione -->
+    <section class="section section--paper section--tight-top line" aria-labelledby="output-title">
+      <div class="container">
+        <div class="split-layout split-layout--1-2" data-reveal>
+          <div>
+            <p class="eyebrow">Cosa ha preso forma</p>
+            <h2 id="output-title" class="heading-lg">
+              L'output <span class="accent-serif">finale.</span>
+            </h2>
+          </div>
+
+          <div>
+            <p class="output-lead output-lead--wide">
+              Una web app AI-native capace di generare indagini multimodali rigiocabili. Guarda il video di presentazione qui sotto per vedere demo e spiegazione del gioco!
+            </p>
+          </div>
+        </div>
+
+        <!-- Video di presentazione del gioco -->
+        <figure class="video-showcase" data-reveal data-reveal-delay="90">
+          <div class="video-showcase__frame">
+            <video
+              class="video-showcase__player"
+              controls
+              preload="metadata"
+              playsinline
+              poster="img/murdermysteryai-poster.png"
+            >
+              <source src="video/murdermysteryai-demo.mp4" type="video/mp4">
+              Il tuo browser non supporta la riproduzione video HTML5.
+            </video>
+          </div>
+        </figure>
+        <p><br>
+            Video creato con l'AI.</p>
+      </div>
+    </section>
+
+    <!-- Prossimo progetto: Antispreco -->
+    <aside class="next-project" aria-label="Prossimo progetto">
+      <div class="container">
+        <a class="next-project__link" href="antispreco.html">
+          <div>
+            <span class="next-project__eyebrow">Prossimo progetto</span>
+            <span class="next-project__title">Antispreco</span>
+          </div>
+          <span class="next-project__arrow arrow-diag" aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Annagiulia Collorafi</p>
+
+      <div class="footer-contacts">
+        <a class="footer-email" href="mailto:annagiulia.collorafi@gmail.com">
+          annagiulia.collorafi@gmail.com
+        </a>
+        <a
+          class="footer-social"
+          href="https://www.linkedin.com/in/annagiulia-collorafi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img class="footer-icon" src="img/linkedin.png" alt="Profilo LinkedIn di Annagiulia Collorafi">
+        </a>
+      </div>
+
+      <a class="footer-top" href="#main-content">Torna su <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

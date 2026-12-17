@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio — UX/UI &amp; Brand Designer</title>
+  <meta name="description" content="Progetto esperienze digitali e do forma ai brand. Portfolio di UX/UI Design, Brand Identity e Comunicazione.">
+
+
+  <!-- Font: DM Sans + Instrument Serif (corsivo editoriale) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="img/annagiulia-collorafi-favicon-bg.png?v=2">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Salta al contenuto principale</a>
+
+  <!-- Header -->
+  <header class="site-header" data-header>
+    <div class="container site-header__inner">
+      <a class="brand-mark" href="index.html" aria-label="Torna alla home">
+        <img src="img/annagiulia-collorafi-logo.png" alt="Logo Annagiulia Collorafi" class="brand-mark__logo">
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Apri menu di navigazione"
+        data-nav-toggle
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Navigazione principale" data-nav>
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#progetti">Progetti</a></li>
+          <li><a class="site-nav__link" href="#chi-sono">Chi sono</a></li>
+          <li>
+            <a class="btn btn--outline-sm" href="mailto:annagiulia.collorafi@gmail.com">
+              Scrivimi
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow eyebrow--dot">UX/UI Design &amp; Digital Communication</p>
+
+          <h1 id="hero-title" class="heading-xl">
+            Progetto esperienze digitali <span class="accent-serif">chiare, accessibili e coerenti</span> 
+            con l'identità del brand.
+          </h1>
+
+          <p class="hero__lead">
+            Ciao, sono Annagiulia e sono una UX/UI Designer. <br>Mi occupo di ricerca, identità visiva, esperienza utente e usabilità per creare prodotti digitali chiari e memorabili.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--sm" href="#progetti">
+              <span>Esplora i miei progetti</span>
+            </a>
+          </div>
+
+          <p class="hero__status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Milano &middot; Disponibile per nuove collaborazioni</span>
+          </p>
+        </div>
+
+        <!-- Visual orbitale lavanda -->
+        <div class="hero__visual" aria-hidden="true" data-reveal data-reveal-delay="120" data-parallax-scene>
+          <div class="orbit-scene">
+            <div class="orbit-sphere orbit-sphere--lg" data-parallax="14"></div>
+            <div class="orbit-sphere orbit-sphere--sm" data-parallax="-18"></div>
+
+            <svg class="orbit-ring" viewBox="0 0 360 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <ellipse
+                cx="180"
+                cy="110"
+                rx="162"
+                ry="62"
+                transform="rotate(-24 180 110)"
+                stroke="#8B76B0"
+                stroke-opacity="0.45"
+                stroke-width="1.25"
+                stroke-dasharray="4 5"
+              />
+            </svg>
+
+            <svg class="orbit-star" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14 1L16.4 11.6L27 14L16.4 16.4L14 27L11.6 16.4L1 14L11.6 11.6L14 1Z"
+                stroke="#5F488C"
+                stroke-width="1.35"
+                fill="#FFFFFF"
+              />
+            </svg>
+
+            <span class="orbit-pill orbit-pill--left" data-parallax="8">UX/UI Design</span>
+            <span class="orbit-pill orbit-pill--right" data-parallax="-10">Brand &amp; Visual Design</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Barra competenze lavanda -->
+    <div class="skills-strip" aria-label="Competenze principali">
+      <div class="container">
+        <ul class="skills-strip__list">
+          <li><span class="strip-icon" aria-hidden="true">&#10022;</span> UX/UI &amp; Product Design</li>
+          <li><span class="strip-icon" aria-hidden="true">&#10022;</span> Brand &amp; Visual Identity</li>
+          <li><span class="strip-icon" aria-hidden="true">&#10022;</span> Design System &amp; Prototipazione</li>
+          <li><span class="strip-icon" aria-hidden="true">&#10022;</span> Content &amp; Social Strategy</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Sezione 01: Quattro progetti alternati -->
+    <section id="progetti" class="section" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-intro" data-reveal>
+          <p class="eyebrow">Casi studio</p>
+          <h2 id="projects-title" class="heading-lg">
+            Quattro progetti per mostrare <br><span class="accent-serif">il mio approccio.</span>
+          </h2>
+          <p class="section-subtitle">
+            Una selezione dei miei ultimi progetti per raccontare il mio metodo basato su ricerca, analisi dell'esperienza utente, creazione dell'identità visiva, prototipazione e realizzazione finale.
+          </p>
+        </div>
+
+        <div class="showcase-list">
+          <!-- Progetto 1: Antispreco (Immagine sx, Testo dx) -->
+          <article class="showcase-item" data-reveal>
+            <div class="showcase-item__media">
+              <img src="img/antispreco-cover.png" alt="Schermate dell'app mobile Antispreco">
+              <span class="media-badge media-badge--left">UX/UI Design</span>
+            </div>
+
+            <div class="showcase-item__content">
+              <div class="showcase-item__meta">
+                <span>UX/UI Design</span>
+                <span>Luglio 2026</span>
+              </div>
+              <h3 class="heading-md">Antispreco</h3>
+              <p class="showcase-item__desc">
+                Meno sprechi, più semplicità: l'app per gestire la dispensa senza stress. <br>Dalla ricerca al design, un'app mobile pensata per ridurre lo spreco alimentare in casa, alleggerendo il carico mentale nella gestione delle scadenze e dell'organizzazione delle ricette quotidiane.
+              </p>
+              <a class="btn btn--primary btn--sm" href="antispreco.html">
+                <span>Scopri il progetto</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Progetto 2: Morena Tigano (Testo sx, Immagine dx) -->
+          <article class="showcase-item showcase-item--reverse" data-reveal>
+            <div class="showcase-item__media">
+              <img src="img/morena-cover.png" alt="Morena Tigano durante una consulenza di armocromia">
+              <span class="media-badge media-badge--right">Web design</span>
+            </div>
+
+            <div class="showcase-item__content">
+              <div class="showcase-item__meta">
+                <span>Web Design</span>
+                <span>Febbraio 2026</span>
+              </div>
+              <h3 class="heading-md">Morena Tigano</h3>
+              <p class="showcase-item__desc">
+                Ideazione e realizzazione di un sito wordpress per una consulente d'immagine svizzera, che trasmetta la sua eleganza, professionalità ed accoglienza creando un percorso che porti i potenziali clienti a conoscerla, fidarsi ed acquistare i suoi servizi.
+              </p>
+              <a class="btn btn--primary btn--sm" href="morena-tigano.html">
+                <span>Scopri il progetto</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Progetto 3: BicoccApp & Campus Radar (Immagine sx, Testo dx) -->
+          <article class="showcase-item" data-reveal>
+            <div class="showcase-item__media">
+              <img src="img/bicoccapp-cover.png" alt="Schermate redesign BicoccApp e mappa Campus Radar">
+              <span class="media-badge media-badge--left">UX/UI Design</span>
+            </div>
+
+            <div class="showcase-item__content">
+              <div class="showcase-item__meta">
+                <span>UX/UI Design</span>
+                <span>Settembre 2026</span>
+              </div>
+              <h3 class="heading-md">BicoccApp &amp; Eventi Bicocca</h3>
+              <p class="showcase-item__desc">
+                Due proposte per scoprire gli eventi universitari nel momento giusto. <br>Da una parte il redesign dell'app universitaria e dall'altra una nuova mappa interattiva delle iniziative del campus, per rendere la vita quotidiana degli studenti più fluida e intuitiva.
+              </p>
+              <a class="btn btn--primary btn--sm" href="bicoccapp.html">
+                <span>Scopri il progetto</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Progetto 4: MurderMysteryAI (Testo sx, Immagine dx) -->
+          <article class="showcase-item showcase-item--reverse" data-reveal>
+            <div class="showcase-item__media">
+              <img src="img/murdermysteryai-cover.png" alt="Interfaccia web app investigativa MurderMysteryAI">
+              <span class="media-badge media-badge--left">Web App</span>
+            </div>
+
+            <div class="showcase-item__content">
+              <div class="showcase-item__meta">
+                <span>Web App</span>
+                <span>Gennaio 2026</span>
+              </div>
+              <h3 class="heading-md">MurderMysteryAI</h3>
+              <p class="showcase-item__desc">
+                Una web app investigativa basata su intelligenza artificiale: dialoghi dinamici, bacheca indizi e interfaccia immersiva progettata per guidare il giocatore dall'inizio alla risoluzione del mistero grazie all'interazione con il Game Master AI.
+              </p>
+              <a class="btn btn--primary btn--sm" href="murdermysteryai.html">
+                <span>Scopri il progetto</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="showcase-footer" data-reveal>
+          <button
+            class="btn btn--outline-pill archive-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="archivio-progetti"
+            data-archive-toggle
+          >
+            <span data-archive-label>Altri progetti</span>
+            <span class="archive-toggle__arrow" aria-hidden="true">&darr;</span>
+          </button>
+        </div>
+
+        <!-- Pannello espandibile: L'archivio / Altre esplorazioni -->
+        <div
+          id="archivio-progetti"
+          class="archive-drawer"
+          hidden
+          data-archive-panel
+        >
+          <div class="archive-drawer__inner">
+            <div class="archive-section">
+              <div class="archive-section__header">
+                <p class="eyebrow">Altre creazioni</p>
+                <h3 class="heading-lg">
+                  Altri modi di <span class="accent-serif">progettare.</span>
+                </h3>
+              </div>
+
+              <div class="archive-grid">
+                <!-- 1. Eden Leaf -->
+                <article class="archive-card">
+                  <div class="archive-card__media archive-card__media--forest">
+                    <img src="img/eden-leaf-cover.png" alt="Interfaccia del sito web solarpunk Eden Leaf"> 
+                    <span class="media-badge media-badge--left">Web Design</span>
+                  </div>
+                  <div class="archive-card__meta">
+                    <span>Web design &middot; Frontend</span>
+                    <span>Mag 2026</span>
+                  </div>
+                  <div class="archive-card__title-row">
+                    <h4 class="archive-card__title">
+                      <a class="archive-card__link" href="#contatti">Eden Leaf</a>
+                    </h4>
+                    <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+                  </div>
+                  <p class="archive-card__desc">
+                    Identità visiva e sito web personalizzato con codice html, css e javascript per un ristorante futuristico. Con particolare attenzione all'accessibilità e alla coerenza tra il brand e l'esperienza digitale.
+                  </p>
+                </article>
+
+                <!-- 2. Myllra -->
+                <article class="archive-card">
+                  <div class="archive-card__media archive-card__media--blush">
+                    <img src="img/myllra-cover.png" alt="Interfaccia mobile responsive per il sito Myllra">
+                    <span class="media-badge media-badge--left">Web Design</span>
+                  </div>
+                  <div class="archive-card__meta">
+                    <span>UI Design &middot; WordPress</span>
+                    <span>Gen 2025</span>
+                  </div>
+                  <div class="archive-card__title-row">
+                    <h4 class="archive-card__title">
+                      <a class="archive-card__link" href="#contatti">Myllra</a>
+                    </h4>
+                    <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+                  </div>
+                  <p class="archive-card__desc">
+                    Landing page promozionale per un lettino per bambini con l'obiettivo di far conoscere e acquistare il prodotto. Il design è stato realizzato con Figma e implementato su WordPress con un tema personalizzato.
+                    </p>
+                </article>
+
+                <!-- 3. Alessandra & Elia -->
+                <article class="archive-card">
+                  <div class="archive-card__media archive-card__media--sky">
+                    <img src="img/alessandra-elia-cover.png" alt="Sito invito digitale desktop e mobile Alessandra e Elia">
+                    <span class="media-badge media-badge--left">Web design</span>
+                  </div>
+                  <div class="archive-card__meta">
+                    <span>WordPress</span>
+                    <span>Giu 2026</span>
+                  </div>
+                  <div class="archive-card__title-row">
+                    <h4 class="archive-card__title">
+                      <a class="archive-card__link" href="https://www.matrimonio-elia-alessandra.it/" target="_blank" rel="noopener noreferrer">Alessandra &amp; Elia</a>
+                    </h4>
+                    <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+                  </div>
+                  <p class="archive-card__desc">
+                    Dalle informazioni per la cerimonia alla lista nozze dinamica, dal form privato per le conferme al drive con le foto. Un sito reale che accompagna una giovane coppia di sposi nel loro giorno più speciale.
+                  </p>
+                </article>
+
+                <!-- 4. Psyché ETS -->
+                <article class="archive-card">
+                  <div class="archive-card__media archive-card__media--violet">
+                    <img src="img/psyche-cover.png" alt="Post social e strategia digitale per Psyché ETS">
+                    <span class="media-badge media-badge--left">Digital strategy</span>
+                  </div>
+                  <div class="archive-card__meta">
+                    <span>Digital Strategy</span>
+                    <span>2025 &mdash; 2026</span>
+                  </div>
+                  <div class="archive-card__title-row">
+                    <h4 class="archive-card__title">
+                      <a class="archive-card__link" href="https://www.instagram.com/associazionepsyche_ets/" target="_blank" rel="noopener noreferrer">Psyché ETS</a>
+                    </h4>
+                    <span class="arrow-diag" aria-hidden="true">&#8599;</span>
+                  </div>
+                  <p class="archive-card__desc">
+                    Strategia digitale, analisi del branding e del posizionamento e gestione dei social per un'associazione culturale che promuove la cultura e l'arte contemporanea.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Sezione 02: Chi sono + Bento Grid Il mio percorso -->
+    <section id="chi-sono" class="section section--lavender" aria-labelledby="about-title">
+      <div class="container">
+        <!-- Intestazione Chi sono + Card Brand -->
+        <div class="about-top">
+          <div data-reveal>
+            <p class="eyebrow">Chi sono</p>
+            <h2 id="about-title" class="heading-lg">
+              Curiosa per natura. <span class="accent-serif">Creativa</span> per scelta.
+            </h2>
+
+            <p class="about-lead">
+              Creo ponti tra ricerca, strategia ed estetica per progettare prodotti chiari e brand che funzionano.
+            </p>
+            <p class="text-muted">
+              Unisco sguardo analitico e sensibilità visiva per trasformare bisogni reali in esperienze digitali coerenti, accessibili e curate nei minimi dettagli, dal primo wireframe al sistema visivo completo.
+            </p>
+
+            <a class="btn btn--outline-pill btn--surface" href="annagiulia-collorafi-cv.pdf" download>
+              <span>Scarica il mio CV</span>
+            </a>
+          </div>
+
+          <div class="about-image" data-reveal data-reveal-delay="120" aria-label="Identità personale ac.">
+            <img src="img/annagiulia-collorafi.png" alt="Annagiulia Collorafi, UX/UI & Brand Designer">
+          </div>
+        </div>
+
+        <!-- Bento Grid 2x2: Esperienze, Formazione, Come lavoro, Competenze -->
+        <div id="percorso" class="bento-grid">
+          <!-- Card 1: Esperienze -->
+          <article class="bento-card" data-reveal data-reveal-delay="0">
+            <h3 class="bento-card__eyebrow">Esperienze lavorative</h3>
+            <ol class="entry-list">
+              <li class="entry-list__item">
+                <span class="entry-list__date">2025 &mdash; 2026</span>
+                <div>
+                  <p class="entry-list__title">Digital Strategist &amp; SMM</p>
+                  <p class="entry-list__sub">Psychè ETS</p>
+                </div>
+              </li>
+              <li class="entry-list__item">
+                <span class="entry-list__date">2022 &mdash; 2024</span>
+                <div>
+                  <p class="entry-list__title">SMM &amp; Content Creator</p>
+                  <p class="entry-list__sub">Redazione ICT Unito</p>
+                </div>
+              </li>
+              <li class="entry-list__item">
+                <span class="entry-list__date">2023 &mdash; 2024</span>
+                <div>
+                  <p class="entry-list__title">UX Designer</p>
+                  <p class="entry-list__sub">Sixeleven</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Card 2: Formazione -->
+          <article class="bento-card" data-reveal data-reveal-delay="80">
+            <h3 class="bento-card__eyebrow">Percorso formativo</h3>
+            <ol class="entry-list">
+              <li class="entry-list__item">
+                <span class="entry-list__date">2024 &mdash; 2026</span>
+                <div>
+                  <p class="entry-list__title">Laurea magistrale in Teoria e Tecnologie della Comunicazione</p>
+                  <p class="entry-list__sub">Università degli Studi di Milano-Bicocca</p>
+                </div>
+              </li>
+              <li class="entry-list__item">
+                <span class="entry-list__date">2021 &mdash; 2024</span>
+                <div>
+                  <p class="entry-list__title">Laurea triennale in Innovazione Sociale, Comunicazione e Nuove Tecnologie</p>
+                  <p class="entry-list__sub">Università degli Studi di Torino</p>
+                </div>
+              </li>
+              <li class="entry-list__item">
+                <span class="entry-list__date">2016 &mdash; 2021</span>
+                <div>
+                  <p class="entry-list__title">Diploma di Maturità</p>
+                  <p class="entry-list__sub">Liceo Classico Cavour di Torino</p>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <!-- Card 3: Curiosità -->
+          <article class="bento-card" data-reveal data-reveal-delay="0">
+            <h3 class="bento-card__eyebrow">3 curiosità su di me</h3>
+            <ul class="approach-list">
+              <li class="approach-list__item">
+                <span class="approach-icon" aria-hidden="true">01</span>
+                <div>
+                  <h4 class="approach-list__title">Sono anche una consulente d'immagine</h4>
+                  <p class="approach-list__desc">Ho iniziato a studiare questa materia per passione durante l'università e ora colore, identità e valorizzazione personale sono parte del mio sguardo progettuale.</p>
+                </div>
+              </li>
+              <li class="approach-list__item">
+                <span class="approach-icon" aria-hidden="true">02</span>
+                <div>
+                  <h4 class="approach-list__title">Suono il pianoforte da autodidatta</h4>
+                  <p class="approach-list__desc">Ho sempre amato la musica e il pianoforte mi permette di sperimentare seguendo la curiosità e imparando fuori da schemi predefiniti.</p>
+                </div>
+              </li>
+              <li class="approach-list__item">
+                <span class="approach-icon" aria-hidden="true">03</span>
+                <div>
+                  <h4 class="approach-list__title">Ho studiato recitazione per più di 10 anni</h4>
+                  <p class="approach-list__desc">Il teatro mi ha insegnato a esprimermi con la voce e il linguaggio non verbale, a parlare in pubblico e collaborare con gli altri per raggiungere un obiettivo comune.</p>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Competenze & Strumenti -->
+          <article class="bento-card" data-reveal data-reveal-delay="80">
+            <h3 class="bento-card__eyebrow">Competenze &amp; Strumenti</h3>
+            <div class="skills-groups">
+              <div class="skills-group">
+                <h4 class="skills-group__title">Design</h4>
+                <ul class="pill-list">
+                  <li class="skill-pill">Figma</li>
+                  <li class="skill-pill">Prototipazione</li>
+                  <li class="skill-pill">Design System</li>
+                </ul>
+              </div>
+
+              <div class="skills-group">
+                <h4 class="skills-group__title">Ricerca &amp; Strategia</h4>
+                <ul class="pill-list">
+                  <li class="skill-pill">UX Research</li>
+                  <li class="skill-pill">User Flow</li>
+                  <li class="skill-pill">Brand Strategy</li>
+                </ul>
+              </div>
+
+              <div class="skills-group">
+                <h4 class="skills-group__title">Web</h4>
+                <ul class="pill-list">
+                  <li class="skill-pill">WordPress</li>
+                  <li class="skill-pill">HTML / CSS / JS</li>
+                  <li class="skill-pill">Accessibilità</li>
+                </ul>
+              </div>
+
+              <div class="skills-group">
+                <h4 class="skills-group__title">Content &amp; Visual</h4>
+                <ul class="pill-list">
+                  <li class="skill-pill">Canva</li>
+                  <li class="skill-pill">Illustrator / PS</li>
+                  <li class="skill-pill">CapCut</li>
+                </ul>
+              </div>
+
+              <div class="skills-group">
+                <h4 class="skills-group__title">Lingue</h4>
+                <ul class="pill-list">
+                  <li class="skill-pill">Italiano</li>
+                  <li class="skill-pill">Inglese</li>
+                  <li class="skill-pill">Francese</li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sezione 03: Testimonianze -->
+    <section class="section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="testimonials-header" data-reveal>
+          <div>
+            <p class="eyebrow">Dicono di me</p>
+            <h2 id="testimonials-title" class="heading-lg">
+              Tre punti di vista sul <span class="accent-serif">mio lavoro.</span>
+            </h2>
+          </div>
+          <p class="testimonials-header__note">
+            Alcune parole raccolte da clienti e collaboratori con cui ho condiviso progetti di design, brand e comunicazione.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <figure class="testimonial-card" data-reveal data-reveal-delay="0">
+            <blockquote class="testimonial-card__quote">
+              <p>&ldquo;...La realizzazione del mio sito web è stata un’esperienza davvero positiva: oltre alla sua competenza e conoscenza, ho apprezzato tantissimo i suoi spunti, i riferimenti e la capacità di guidarmi con idee sempre interessanti e azzeccate. Affidabilità, disponibilità, velocità e una straordinaria attenzione ai dettagli sono qualità che fanno davvero la differenza...&rdquo;</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__name">Morena Tigano</span>
+              <span class="testimonial-card__role">Sito Web</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card" data-reveal data-reveal-delay="90">
+            <blockquote class="testimonial-card__quote">
+              <p>&ldquo;Ho avuto modo di lavorare con lei e si è dimostrata autonoma, partecipativa e molto concentrata sugli obiettivi. Inoltre si è rivelata sempre molto propositiva e preparata. Posso dire di aver avuto un'ottima esperienza a lavorare con lei.&rdquo;</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__name">Associazione Psyché</span>
+              <span class="testimonial-card__role">Digital Strategy</span>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card" data-reveal data-reveal-delay="180">
+            <blockquote class="testimonial-card__quote">
+              <p>&ldquo;Abbiamo chiesto ad Annagiulia di fare il nostro sito del matrimonio ed è venuto spettacolare!
+                  Il sito risulta pulito e molto professionale, ci sono arrivati tantissimi complimenti dalle persone.
+                  Si vede subito che ha lavorato davvero bene e siamo riusciti a gestire tutto con facilità. Una volta completato il progetto è sempre stata disponibile per effettuare modifiche in base alle nostre richieste o necessità. Ottimo lavoro!&rdquo;</p>
+            </blockquote>
+            <figcaption class="testimonial-card__author">
+              <span class="testimonial-card__name">Elia e Alessandra</span>
+              <span class="testimonial-card__role">Sito Web</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner CTA finale -->
+    <section id="contatti" class="section section--lavender-strong cta-banner" aria-labelledby="cta-title">
+      <div class="container cta-banner__inner" data-reveal>
+        <p class="eyebrow eyebrow--centered">Cerchi una designer da inserire nel tuo team?</p>
+        <h2 id="cta-title" class="heading-xl heading-xl--cta">
+          Le migliori collaborazioni iniziano<br>
+          da una <span class="accent-serif">conversazione.</span>
+        </h2>
+
+        <a class="btn btn--primary btn--sm" href="mailto:annagiulia.collorafi@gmail.com">
+          <span>Scrivimi</span>
+        </a>
+
+        <p class="cta-banner__sub">
+          oppure contattami su
+          <a href="https://www.linkedin.com/in/annagiulia-collorafi" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>&copy; 2026 Annagiulia Collorafi</p>
+
+      <div class="footer-contacts">
+        <a class="footer-email" href="mailto:annagiulia.collorafi@gmail.com">
+          annagiulia.collorafi@gmail.com
+        </a>
+        <a
+          class="footer-social"
+          href="https://www.linkedin.com/in/annagiulia-collorafi"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <img class="footer-icon" src="img/linkedin.png" alt="Profilo LinkedIn di Annagiulia Collorafi">
+        </a>
+      </div>
+
+      <a class="footer-top" href="#main-content">Torna su <span aria-hidden="true">&uarr;</span></a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
